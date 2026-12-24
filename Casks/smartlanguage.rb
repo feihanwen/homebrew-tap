@@ -22,7 +22,7 @@ cask "smartlanguage" do
   ]
 
   caveats <<~EOS
-    If macOS blocks the first launch, install with --no-quarantine or run:
+    If macOS blocks the first launch, run:
       xattr -cr /Applications/SmartLanguage.app
 
     After launching, grant Accessibility permission in:

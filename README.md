@@ -5,7 +5,13 @@ Homebrew tap for `feihanwen`'s macOS apps.
 ## SmartLanguage
 
 ```bash
-brew install --cask --no-quarantine feihanwen/tap/smartlanguage
+brew install --cask feihanwen/tap/smartlanguage
+```
+
+If macOS blocks the first launch, run:
+
+```bash
+xattr -cr /Applications/SmartLanguage.app
 ```
 
 Upgrade:
