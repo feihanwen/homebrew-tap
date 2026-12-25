@@ -1,6 +1,6 @@
 cask "smartlanguage" do
-  version "1.2.2"
-  sha256 "2c82fa02e9a6a5daa309ff481b330b5f610354a8b76ed19472768f3967dd5dec"
+  version "1.2.3"
+  sha256 "d245e9ee5ab8491ba555f3bf829927cbd88d0d0efafa9c65e98e9e4398e90c80"
 
   url "https://github.com/feihanwen/SmartLanguage/releases/download/v#{version}/SmartLanguage_v#{version}_arm64.dmg"
   name "SmartLanguage"
